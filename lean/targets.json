@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204046-87B0-GoldfeldConjectureMeanAnalyticRankByDiscriminant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "72da1879b18af192d879010de3e75a706b01c34430b07d8c62d31b34d14b0100",
+      "source": {
+        "revision": "081a7a9b011ee028da61fafc89d6aa8c1cb64e29",
+        "path": "README.md",
+        "sha256": "286ce235ec362715724ca8c88304d830012d008ef8a296d947130ed4a0fae538",
+        "authors": [
+          "Dorian Goldfeld"
+        ],
+        "locator": "Conjectures on elliptic curves over quadratic fields (1979), Section B, The average order of the rank, Conjecture (B), printed p. 113, PDF p. 6. DOI 10.1007/BFb0062705.",
+        "prior_credit": "Dorian Goldfeld proposed the mean over quadratic-field discriminants. OpenAI’s October 6, 2026 companion preprint, Theorems 1.1 and 1.2, treats the mean and high-rank tail with a bound on the absolute signed squarefree parameter. Its Section 1.2 explicitly identifies Goldfeld’s original ordering."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that the mean analytic rank, with the bound on the absolute quadratic-field discriminant, satisfies the following limit.\n\n$$\\lim_{X\\to\\infty}\\frac{1}{\\#F_X}\\sum_{d\\in F_X}r_{\\mathrm{an}}(E^{(d)})=\\frac12.$$",
+          "title": "Goldfeld’s Conjecture on Mean Analytic Rank by Quadratic-Field Discriminant",
+          "value": "The target records the rank-weighted limit with the absolute discriminant of the quadratic field as cutoff. Twists of high analytic rank contribute their full orders of vanishing."
+        },
+        "zh": {
+          "statement": "证明按二次域判别式绝对值截取样本时，平均解析秩满足下列极限。\n\n$$\\lim_{X\\to\\infty}\\frac{1}{\\#F_X}\\sum_{d\\in F_X}r_{\\mathrm{an}}(E^{(d)})=\\frac12.$$",
+          "title": "Goldfeld 猜想（二次域判别式排序下的平均解析秩）",
+          "value": "本题按二次域判别式绝对值截取样本后取秩的平均值。高解析秩的扭曲按其完整零点阶数计入。"
+        }
+      }
+    }
+  }
 }
